@@ -1,2 +1,4 @@
 # Remove-Turbowarp-Costume-Editor-Boundary
-it removes the costume editor boundary in turbowarp
+This userscript removes the costume editor boundary in turbowarp.
+
+Disclaimer: This userscript was created with the help of LLMs.
